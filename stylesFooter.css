@@ -1,0 +1,118 @@
+/* Estilos para el footer sticky sin modificar la estructura HTML */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* viewport height */
+}
+
+/* Hacer que todos los elementos directos del body excepto el footer crezcan */
+body > *:not(footer) {
+  flex-grow: 0; /* Por defecto, no crecen */
+}
+
+/* El contenedor principal (normalmente la sección principal) debe crecer para empujar el footer */
+body > section.product-catalog,
+body > .services-container,
+body > .account-container,
+body > .contract-container,
+body > .checkout-container,
+body > .confirmation-container,
+body > main,
+body > .container,
+body > div.container {
+  flex: 1 0 auto; /* Este elemento crecerá para llenar el espacio */
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 30px;
+  flex-shrink: 0; /* Evita que el footer se encoja */
+}
+
+/* Estilos para el footer sticky */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* viewport height */
+}
+
+.content-wrapper {
+  flex: 1 0 auto; /* Esto hace que el contenido ocupe todo el espacio disponible */
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 30px;
+  flex-shrink: 0; /* Evita que el footer se encoja */
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-copyright {
+  font-size: 0.9rem;
+}
+
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #0d6efd;
+}
+
+.footer-contact {
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.footer-contact p {
+  margin-bottom: 5px;
+}
+
+.footer-contact i {
+  margin-right: 8px;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-contact {
+    text-align: center;
+  }
+}

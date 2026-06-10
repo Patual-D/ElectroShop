@@ -1,0 +1,246 @@
+/*  */
+.account-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 15px;
+}
+
+.account-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 15px;
+}
+
+.account-section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.account-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 10px;
+}
+
+.account-section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #333;
+  margin: 0;
+}
+
+.account-info-item {
+  margin-bottom: 15px;
+}
+
+.account-info-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.account-info-value {
+  font-size: 1rem;
+  color: #333;
+}
+
+.account-menu {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+}
+
+.account-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  border-radius: 6px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.account-menu-item:hover {
+  background-color: #f8f9fa;
+  color: #0d6efd;
+}
+
+.account-menu-item.active {
+  background-color: #e9f0ff;
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.account-menu-icon {
+  margin-right: 12px;
+  width: 20px;
+  text-align: center;
+}
+
+.edit-link {
+  color: #0d6efd;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.edit-link:hover {
+  text-decoration: underline;
+}
+
+.account-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 15px;
+}
+
+.account-header {
+  margin-bottom: 25px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 15px;
+}
+
+.account-section {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.account-section-header {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 10px;
+}
+
+.account-section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #333;
+  margin: 0;
+}
+
+.account-menu {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 15px;
+}
+
+.account-menu-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 15px;
+  border-radius: 6px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.account-menu-item:hover {
+  background-color: #f8f9fa;
+  color: #0d6efd;
+}
+
+.account-menu-item.active {
+  background-color: #e9f0ff;
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.account-menu-icon {
+  margin-right: 12px;
+  width: 20px;
+  text-align: center;
+}
+
+.form-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.save-btn {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  padding: 8px 25px;
+  font-weight: 500;
+}
+
+.save-btn:hover {
+  background-color: #0b5ed7;
+  border-color: #0b5ed7;
+}
+
+.order-history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-history-table th {
+  background-color: #f8f9fa;
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.order-history-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.order-history-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.order-number {
+  font-weight: 600;
+}
+
+.order-date {
+  color: #6c757d;
+}
+
+.order-total {
+  font-weight: 600;
+  color: #212529;
+}
+
+.payment-method {
+  color: #495057;
+}
+
+.order-action {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.order-action:hover {
+  text-decoration: underline;
+}
+
+.no-orders {
+  padding: 30px;
+  text-align: center;
+  color: #6c757d;
+}

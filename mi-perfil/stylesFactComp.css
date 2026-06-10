@@ -1,0 +1,180 @@
+/* Estilos para la página de facturar compras */
+.invoice-container {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.invoice-header {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.invoice-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #212529;
+}
+
+.invoice-subtitle {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.fiscal-info-alert {
+  margin-bottom: 25px;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.order-table th {
+  background-color: #f8f9fa;
+  padding: 12px 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.order-table td {
+  padding: 15px;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: middle;
+}
+
+.order-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.order-number {
+  font-weight: 600;
+}
+
+.order-date {
+  color: #6c757d;
+}
+
+.order-total {
+  font-weight: 600;
+  color: #212529;
+}
+
+.invoice-actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invoice-total {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.invoice-card {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #dee2e6;
+}
+
+.invoice-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.invoice-card-title {
+  font-weight: 600;
+  color: #212529;
+}
+
+.invoice-card-date {
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.invoice-card-content {
+  font-size: 0.9rem;
+  color: #212529;
+}
+
+.invoice-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #dee2e6;
+}
+
+.invoice-card-total {
+  font-weight: 600;
+  color: #212529;
+}
+
+.no-orders {
+  padding: 30px;
+  text-align: center;
+  color: #6c757d;
+}
+
+.tab-content {
+  padding-top: 20px;
+}
+
+/* Estilos específicos para las pestañas */
+.nav-tabs .nav-link {
+  color: #495057 !important;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  margin-right: 5px;
+  font-weight: 500;
+}
+
+.nav-tabs .nav-link:hover {
+  color: #0d6efd !important;
+  border-color: #dee2e6 #dee2e6 #fff;
+}
+
+.nav-tabs .nav-link.active {
+  color: #0d6efd !important;
+  background-color: #fff;
+  border-color: #dee2e6 #dee2e6 #fff;
+  font-weight: 600;
+}
+
+/* Estilos para el contenido de las pestañas */
+.tab-pane {
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  border-top: none;
+  padding: 20px;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+/* Estilos para los elementos de lista en las facturas */
+.invoice-card-content ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+  color: #212529;
+}
+
+.invoice-card-content li {
+  margin-bottom: 5px;
+}
